@@ -1,0 +1,9 @@
+[submodule "hw/hw1_clone/my-git-project"]
+	path = hw/hw1_clone/my-git-project
+	url = https://github.com/SusanSong8848/my-git-project
+[submodule "hw/CuiNan_hw_clone/CN-create234_project"]
+	path = hw/CuiNan_hw_clone/CN-create234_project
+	url = https://github.com/CN-create234/my-project
+[submodule "hw/hw1"]
+	path = hw/hw1
+	url = https://github.com/SusanSong8848/my-git-project
