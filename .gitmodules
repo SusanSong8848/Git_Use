@@ -1,0 +1,3 @@
+[submodule "hw/CuiNan_hw_clone"]
+	path = hw/CuiNan_hw_clone
+	url = ./hw/CuiNan_hw_clone
